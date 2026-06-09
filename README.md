@@ -17,7 +17,7 @@ Set:
 Enable LAPS → Yes
 
 
-<img src="https://imgur.com/yeTXA8K.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://imgur.com/QD47sTT.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 
 
@@ -63,8 +63,17 @@ Creat the Laps Config finally
 <br />
 <img src="https://imgur.com/XkgDGuM.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
-<img src="https://imgur.com/XkgDGuM.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+
+
+View the Repot of the LAps Config , It show it was sucessfull
+<img src="https://imgur.com/YHOV0PI.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
+
+Go to Device , then choose the device , then local admin
+
+<img src="https://imgur.com/38jEwtw.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
 
 
 
